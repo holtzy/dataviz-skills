@@ -24,7 +24,7 @@ If the chart is unclear (cropped screenshot, missing data, unknown audience), as
 
 ## 2. Describe the chart
 
-Before judging, write down in a few lines what is actually there:
+Before judging, note for yourself what is actually there. Don't include this description in the roast.
 
 - chart type and what each visual channel encodes (position, length, color, size…)
 - number of groups, series and points
@@ -51,13 +51,10 @@ Use this structure:
 
 <One cheeky line about the chart, never about its author.>
 
-**Verdict:** <one sentence: the single most important thing to fix>.
-Checked 61 caveats: <n> flagged, <n> not applicable, <n> couldn't check.
-
-## What to fix
+**What to fix** · 61 cards checked, <n> flagged
 
 ### 🔴 <Caveat title>
-**What I see:** <the specific evidence in this chart: which axis, which bars, which colors>
+**What I see:** <one short sentence: the evidence in this chart>
 **Fix:** <the card's fix, applied to this chart, with code if the user shared code>
 [Flashcard](<image link from the card>) · [Read more](<read more link>)
 
@@ -74,7 +71,7 @@ Checked 61 caveats: <n> flagged, <n> not applicable, <n> couldn't check.
 ```
 
 - **Order by severity:** 🔴 misleading (the reader can draw a wrong conclusion: mostly the "Misleading charts" section), 🟠 hard to read (wrong chart type, color, labels, overplotting), 🟡 polish (alignment, fonts, boxes, decluttering).
-- Keep "What I see" concrete: name the element, quote the value or the label. "The y-axis starts at 50, so the 52 vs 58 bars look like a 4× difference" beats "The axis is truncated".
+- Keep "What I see" short and concrete: name the element, quote the value. "Y-axis starts at 50: 52 vs 58 looks like a 4× gap" beats "The axis is truncated".
 - The roast line is the only joke. Everything after it is straight, useful feedback.
 - No flagged caveat? Say so plainly, and keep "What works well" and "Couldn't check".
 
