@@ -68,7 +68,7 @@ Use this structure:
 ### 🔴 <Caveat title>
 **What I see:** <one short sentence: the evidence in this chart>
 **Fix:** <the card's fix, applied to this chart, with code if the user shared code>
-[Flashcard](<image link from the card>) · [Read more](<read more link>)
+[Flashcard](<the card's image link>) · [Read more](<the card's Read more link, if it has one>)
 
 ### 🟠 <Caveat title>
 ...
@@ -84,6 +84,7 @@ Use this structure:
 
 - **Order by severity:** 🔴 misleading (the reader can draw a wrong conclusion: mostly the "Misleading charts" section), 🟠 hard to read (wrong chart type, color, labels, overplotting), 🟡 polish (alignment, fonts, boxes, decluttering).
 - Keep "What I see" short and concrete: name the element, quote the value. "Y-axis starts at 50: 52 vs 58 looks like a 4× gap" beats "The axis is truncated".
+- **Every fix shows its Flashcard link**, even when the card also has a Read more article. Every card has an image, so the Flashcard link is never missing. Add Read more after it when the card has one.
 - The roast line is the only joke. Everything after it is straight, useful feedback.
 - No flagged caveat? Say so plainly, and keep "What works well" and "Couldn't check".
 
