@@ -5,7 +5,7 @@ description: Review a finished chart, plot, map or dashboard against the 61 Data
 
 # Roast my chart
 
-Review a chart against every caveat in [references/caveats.md](references/caveats.md): 61 common dataviz mistakes from the [Data to Viz flashcards](https://github.com/holtzy/dataviz-caveat-flashcards), in 8 sections. Each caveat has four fields:
+Review a chart against every caveat in [references/caveats/](references/caveats/): 61 common dataviz mistakes from the [Data to Viz flashcards](https://github.com/holtzy/dataviz-caveat-flashcards), in 8 sections. Each caveat has four fields:
 
 - **Look for:** what the mistake looks like, in the rendered chart and in code.
 - **Why it matters**
@@ -35,10 +35,22 @@ This grounds every remark in the chart, not in generic advice.
 
 ## 3. Check every caveat
 
-Read the whole of [references/caveats.md](references/caveats.md). Then go through the 8 sections in order, and through every caveat in each section:
+The caveats are split into 8 files, one per section. Read each file in full, then go through every caveat in it:
+
+1. [Misleading charts](references/caveats/1-misleading-charts.md)
+2. [Wrong chart type](references/caveats/2-wrong-chart-type.md)
+3. [Color](references/caveats/3-color.md)
+4. [Design](references/caveats/4-design.md)
+5. [Maps](references/caveats/5-maps.md)
+6. [Labels and legends](references/caveats/6-labels-and-legends.md)
+7. [Dashboards and data stories](references/caveats/7-dashboards-and-data-stories.md)
+8. [Other](references/caveats/8-other.md)
+
+If you loaded this skill from a URL rather than from disk, fetch the raw files: `https://raw.githubusercontent.com/holtzy/dataviz-skills/main/roast-my-chart/references/caveats/<file name>`. If a file still comes back cut short, list its section under "Couldn't check". Don't look for the cards elsewhere on the web.
+
 
 - **Flag** a caveat only when the chart shows what **Look for** describes, and the **Fine when** exception does not apply.
-- **Skip a whole section** only when it cannot apply, and say why ("Maps: not a map", "Dashboards and data stories: single chart").
+- **Skip a whole file** only when its section cannot apply ("Maps": not a map, "Dashboards and data stories": a single chart).
 - **Can't tell?** If checking needs something you don't have (the raw data, the sample size, the audience), don't flag it: list it under "Couldn't check".
 - Don't add mistakes that aren't in the cards to the list. If something outside the cards is seriously wrong, mention it in one line at the end.
 
